@@ -56,7 +56,7 @@ figure img { display: block; width: 100%; height: auto; }
 figcaption { margin-top: 0.4rem; font-size: 0.8rem; color: #666; text-indent: 2vw; }
 @media (orientation: portrait) { figure { flex-direction: column; } }
 
-h3 { margin-top: 3rem; }
+
 
 .ranking, #map { width: calc(100% + 4vw); margin: 0.5rem -2vw 1.5rem; }
 .ranking {
